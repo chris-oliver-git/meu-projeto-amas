@@ -25,3 +25,11 @@ dist-ssr
 
 # Metadados do Windows/Google Drive
 desktop.ini
+
+# Pacotes locais de publicação e cópia temporária de sincronização
+*.zip
+entrega-filezilla-*/
+atualizacao-anexos-*/
+AMAS-ATUALIZACAO-TEXTOS-ANEXOS/
+AMAS-PLANOS-ATUALIZADOS-FILEZILLA/
+.github-sync-amas/

@@ -77,6 +77,7 @@
    O modo fullscreen do fornecedor também é ativado por altura <= 768px.
    Limitamos o host: o painel interno usa 100% desse espaço, sem cobrir o site. */
 ez-webchat {
+  --ez-body: #fff !important;
   position: fixed !important;
   inset: auto max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) auto !important;
   --ez-panel-w: min(420px, calc(100vw - 40px)) !important;

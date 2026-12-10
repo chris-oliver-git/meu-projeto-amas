@@ -37,5 +37,8 @@ export function closeSchedulingChat(): void {
 
 // Preserve the provider logo and all service settings; fill its circular launcher.
 export function configureSchedulingChatIcon(): void {
-  if (document.querySelector('ez-webchat')) api()?.set?.('iconFullSize', true);
+  if (document.querySelector('ez-webchat')) {
+    api()?.set?.('theme', 'light');
+    api()?.set?.('iconFullSize', true);
+  }
 }

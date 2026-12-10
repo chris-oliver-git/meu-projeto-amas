@@ -1,0 +1,103 @@
+/* AMAS Design System 1.0 — extraído do site em 24/11/2026.
+   CSS independente de React/Tailwind. Aplicação restrita ao ancestral .amas-ui. */
+.amas-ui {
+  --amas-primary: #0b1f52;
+  --amas-primary-hover: #112d75;
+  --amas-accent: #ff6b00;
+  --amas-accent-hover: #e05e00;
+  --amas-accent-soft: #fdf2e9;
+  --amas-background: #f8fafc;
+  --amas-background-alt: #f4f6f9;
+  --amas-surface: #ffffff;
+  --amas-text: #2c3e50;
+  --amas-muted: #4b5563;
+  --amas-border: #e5e7eb;
+  --amas-footer-text: #a5b4fc;
+  --amas-font: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --amas-radius-sm: 8px;
+  --amas-radius-md: 12px;
+  --amas-radius-lg: 16px;
+  --amas-radius-xl: 24px;
+  --amas-radius-pill: 9999px;
+  --amas-space-1: 4px;
+  --amas-space-2: 8px;
+  --amas-space-3: 12px;
+  --amas-space-4: 16px;
+  --amas-space-6: 24px;
+  --amas-space-8: 32px;
+  --amas-space-12: 48px;
+  --amas-space-16: 64px;
+  --amas-shadow-sm: 0 1px 3px rgb(0 0 0 / 10%);
+  --amas-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 10%), 0 2px 4px -2px rgb(0 0 0 / 10%);
+  --amas-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 10%), 0 4px 6px -4px rgb(0 0 0 / 10%);
+  --amas-duration: 200ms;
+  color: var(--amas-text);
+  background: var(--amas-background);
+  font-family: var(--amas-font);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.amas-ui *, .amas-ui *::before, .amas-ui *::after { box-sizing: border-box; }
+.amas-ui :where(h1, h2, h3, p) { margin: 0; }
+.amas-ui :where(button, input, select, textarea) { font: inherit; }
+.amas-ui :where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--amas-primary);
+  outline-offset: 4px;
+}
+.amas-ui .amas-container { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 16px; }
+.amas-ui .amas-container--narrow { max-width: 1024px; }
+.amas-ui .amas-section { padding-block: 48px; }
+.amas-ui .amas-stack { display: grid; gap: 24px; }
+.amas-ui .amas-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.amas-ui .amas-title { color: var(--amas-primary); font-size: clamp(30px, 5vw, 48px); font-weight: 900; line-height: 1.15; letter-spacing: -.025em; }
+.amas-ui .amas-heading { color: var(--amas-primary); font-size: clamp(24px, 3vw, 30px); font-weight: 900; line-height: 1.25; letter-spacing: -.025em; }
+.amas-ui .amas-card-title { color: var(--amas-primary); font-size: 20px; font-weight: 700; line-height: 1.3; }
+.amas-ui .amas-muted { color: var(--amas-muted); }
+.amas-ui .amas-label { color: var(--amas-primary); font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.amas-ui .amas-header { position: sticky; top: 0; z-index: 50; background: var(--amas-surface); border-bottom: 1px solid var(--amas-border); box-shadow: var(--amas-shadow-sm); }
+.amas-ui .amas-header-row { min-height: 80px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-block: 12px; }
+.amas-ui .amas-brand { color: var(--amas-primary); font-size: 24px; font-weight: 900; text-decoration: none; }
+.amas-ui .amas-logo { display: block; width: auto; height: 44px; max-width: 100%; object-fit: contain; }
+.amas-ui .amas-nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.amas-ui .amas-nav-link { border: 0; border-radius: var(--amas-radius-pill); padding: 8px 16px; background: transparent; color: var(--amas-primary); text-decoration: none; font-size: 14px; font-weight: 700; cursor: pointer; }
+.amas-ui .amas-nav-link:hover, .amas-ui .amas-nav-link[aria-current="page"] { background: var(--amas-accent-soft); color: var(--amas-primary); }
+.amas-ui .amas-hero { background: var(--amas-primary); color: white; padding-block: 64px; text-align: center; }
+.amas-ui .amas-hero .amas-title { color: white; font-size: clamp(30px, 5vw, 54px); }
+.amas-ui .amas-hero p { max-width: 720px; margin-inline: auto; color: #e5e7eb; font-size: clamp(16px, 2vw, 20px); }
+.amas-ui .amas-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 12px 24px; border: 1px solid transparent; border-radius: var(--amas-radius-md); background: var(--amas-primary); color: white; font-size: 14px; font-weight: 800; text-decoration: none; cursor: pointer; box-shadow: var(--amas-shadow-sm); transition: background var(--amas-duration), box-shadow var(--amas-duration), transform var(--amas-duration); }
+.amas-ui .amas-button:hover { background: var(--amas-primary-hover); box-shadow: var(--amas-shadow-md); }
+/* Texto azul sobre laranja mantém contraste em rótulos pequenos. */
+.amas-ui .amas-button--accent { background: var(--amas-accent); color: var(--amas-primary); }
+.amas-ui .amas-button--accent:hover { background: var(--amas-accent-hover); }
+.amas-ui .amas-button--outline { background: var(--amas-surface); color: var(--amas-primary); border-color: #d1d5db; box-shadow: none; }
+.amas-ui .amas-button--outline:hover { background: var(--amas-accent-soft); }
+.amas-ui .amas-button--pill { border-radius: var(--amas-radius-pill); }
+.amas-ui .amas-button:disabled { opacity: .55; cursor: not-allowed; }
+.amas-ui .amas-card { padding: 24px; border: 1px solid var(--amas-border); border-radius: var(--amas-radius-lg); background: var(--amas-surface); box-shadow: var(--amas-shadow-sm); }
+.amas-ui .amas-card--plan { border: 2px solid var(--amas-primary); border-radius: var(--amas-radius-xl); }
+.amas-ui .amas-card--featured { border-color: var(--amas-accent); }
+.amas-ui .amas-price { color: var(--amas-primary); font-size: 36px; font-weight: 900; line-height: 1.2; }
+.amas-ui .amas-badge { display: inline-flex; align-items: center; gap: 4px; padding: 4px 16px; background: var(--amas-primary); color: white; border-radius: var(--amas-radius-pill); font-size: 12px; font-weight: 700; }
+.amas-ui .amas-badge--accent { background: var(--amas-accent-soft); color: var(--amas-primary); }
+.amas-ui .amas-alert { padding: 16px; border: 1px solid #fed7aa; border-left: 4px solid var(--amas-accent); border-radius: var(--amas-radius-lg); background: #fff7ed; color: var(--amas-text); }
+.amas-ui .amas-field { display: grid; gap: 8px; color: var(--amas-primary); font-size: 14px; font-weight: 700; }
+.amas-ui .amas-input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #9ca3af; border-radius: var(--amas-radius-md); background: var(--amas-surface); color: var(--amas-text); }
+.amas-ui .amas-input[aria-invalid="true"] { border-color: #b91c1c; }
+.amas-ui .amas-error { color: #b91c1c; font-size: 14px; }
+.amas-ui .amas-footer { padding-block: 48px 32px; background: var(--amas-primary); color: var(--amas-footer-text); }
+.amas-ui .amas-footer :where(a, h2, h3) { color: white; }
+.amas-ui .amas-icon { width: 20px; height: 20px; flex-shrink: 0; }
+@media (min-width: 640px) {
+  .amas-ui .amas-container { padding-inline: 24px; }
+  .amas-ui .amas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .amas-ui .amas-logo { height: 56px; }
+}
+@media (min-width: 1024px) {
+  .amas-ui .amas-container { padding-inline: 32px; }
+  .amas-ui .amas-section { padding-block: 80px; }
+  .amas-ui .amas-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .amas-ui *, .amas-ui *::before, .amas-ui *::after { transition: none !important; animation: none !important; }
+}

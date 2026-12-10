@@ -1,0 +1,5 @@
+# Preserva os bytes dos documentos e imagens em qualquer sistema operacional.
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary

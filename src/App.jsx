@@ -201,7 +201,7 @@ export default function App() {
       <div className="flex-grow">
         {paginaAtiva === 'inicio' ? (
           <>
-            {/* HERO SECTION - CORRIGIDO PARA .PNG */}
+            {/* BANNER INICIAL */}
             <section className="relative bg-[#0b1f52] overflow-hidden min-h-[500px] sm:min-h-[580px] flex items-center justify-center px-4 sm:px-6">
               <div className="absolute inset-0 z-0">
                 <img 

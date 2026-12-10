@@ -24,14 +24,14 @@ const DOCUMENTOS = [
     arquivo: "/2023-REGULAMENTO-AMAS.pdf"
   },
   {
-    titulo: "Anexo I - Comparativo das Assistências (2025)",
-    descricao: "Valores de referência para coparticipação em consultas e exames. - (11/2025)",
-    arquivo: "/Anexo-1-112025-Comparativo-das-Assistencias.pdf"
+    titulo: "Planos Antigos - Comparativo das Assistências (2026)",
+    descricao: "Valores de referência para coparticipação dos planos AMAS: 24, Fácil, Integral, Especial, Essencial Família e Total. - (12/2026)",
+    arquivo: "/2026_12_Planos_Antigos_Comparativo_das_Assistencias.pdf"
   },
   {
-    titulo: "Anexo II - Comparativo das Assistências (2026)",
-    descricao: "Valores de referência para coparticipação em consultas e exames. - (08/2026)",
-    arquivo: "/Anexo-2-082026-Comparativo-das-Assistencias.pdf"
+    titulo: "Novos Planos - Comparativo das Assistências (2026)",
+    descricao: "Valores de referência para coparticipação dos planos AMAS: Prático, Cuidado, Bem-Estar, Conforto e Família Plus. - (12/2026)",
+    arquivo: "/2026_12_Novos_Planos_Comparativo_das_Assistencias.pdf"
   },
   {
     titulo: "Anexo III - Prazos de Acesso",
